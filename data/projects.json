@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Student Result System",
+    "description": "A simple web app to store student marks and calculate grades.",
+    "tech": "HTML, CSS, JavaScript"
+  },
+  {
+    "title": "Weather App",
+    "description": "Shows weather information for a city using an API.",
+    "tech": "JavaScript, API"
+  },
+  {
+    "title": "Portfolio Website",
+    "description": "A personal website to showcase my skills, projects, and contact details.",
+    "tech": "HTML, CSS, Node.js, Express"
+  }
+]
